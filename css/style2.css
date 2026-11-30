@@ -1,0 +1,203 @@
+
+:root {
+    --kleur-ap: #e6007e;
+    --font-kop: "Poppins", sans-serif;
+
+    --achtergrond: #ffffff;
+    --paars: #0d00ff;
+    --blauw: #3543b4;
+    --wit: #ffffff;
+    --zwart: #000000;
+}
+
+/* ALGEMEEN */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--achtergrond);
+    color: var(--zwart);
+    font-family: Arial, sans-serif;
+}
+
+/* HEADER - BLAUWE BALK */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    background-color: var(--blauw);
+    color: var(--wit);
+
+    width: 100%;
+    min-height: 95px;
+    padding: 20px 5%;
+
+    border-bottom: none;
+}
+
+/* LOGO EN NAAM */
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+
+    font-size: 28px;
+    font-weight: bold;
+    color: var(--wit);
+}
+
+.logo-icon {
+    color: var(--wit);
+    font-size: 50px;
+}
+
+/* LOGO AFBEELDING */
+.logo img {
+    width: 50px;
+    height: 50px;
+    object-fit: contain;
+}
+
+/* MENU */
+.menu-button {
+    background: transparent;
+    border: 1px solid var(--wit);
+    color: var(--wit);
+
+    font-size: 25px;
+    padding: 8px 18px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+/* NAVIGATIE */
+nav {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+nav a {
+    display: inline-block;
+    color: var(--wit);
+    text-decoration: none;
+
+    font-size: 18px;
+    font-weight: bold;
+    padding: 5px;
+}
+
+nav a:hover {
+    color: #ccccff;
+}
+
+/* MAIN */
+main {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 30px;
+
+    margin: 40px 5%;
+}
+
+h1 {
+    color: var(--paars);
+    font-size: 45px;
+    margin-bottom: 10px;
+}
+
+.intro {
+    font-size: 20px;
+    margin-bottom: 25px;
+}
+
+h2 {
+    color: var(--paars);
+    margin-bottom: 25px;
+}
+
+/* INFO BOX */
+.info-box {
+    border: 1px solid var(--paars);
+    border-radius: 10px;
+    padding: 20px;
+
+    font-size: 20px;
+    line-height: 1.5;
+}
+
+/* PROFILE CARD */
+.profile-card {
+    border: 1px solid var(--paars);
+    border-radius: 10px;
+    padding: 30px;
+}
+
+.profile-card img {
+    width: 100%;
+    max-width: 300px;
+    height: 300px;
+
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.profile-card h2 {
+    margin-top: 10px;
+    margin-bottom: 15px;
+}
+
+.profile-card p {
+    font-size: 18px;
+    line-height: 1.5;
+}
+
+/* RESPONSIVE - GSM EN TABLET */
+@media (max-width: 800px) {
+
+    header {
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    .logo {
+        font-size: 23px;
+    }
+
+    .logo-icon {
+        font-size: 40px;
+    }
+
+    .menu-button {
+        display: block;
+    }
+
+    nav {
+        display: none;
+        flex-direction: column;
+        align-items: flex-start;
+        width: 100%;
+        gap: 10px;
+    }
+
+    nav.active {
+        display: flex;
+    }
+
+    nav a {
+        display: block;
+        font-size: 18px;
+    }
+
+    main {
+        grid-template-columns: 1fr;
+    }
+
+    h1 {
+        font-size: 35px;
+    }
+}

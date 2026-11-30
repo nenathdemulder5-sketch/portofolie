@@ -1,0 +1,10 @@
+.ap-link {
+    text-decoration: underline;
+    color: #353FFF;
+    font-weight: bold;
+    transition: color 0.3s ease;
+}
+
+.ap-link:hover {
+    color: #1724A8;
+}
