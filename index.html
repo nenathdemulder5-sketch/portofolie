@@ -1,64 +1,126 @@
+
 <!DOCTYPE html>
 <html lang="nl-BE" class="scroll-smooth">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Nenath De Mulder — portfolio van een student systeem- en netwerkbeheer</title>
-    <!-- ben niet zo zeker of dit -->
-    <meta name="description" content="Portfolio van Nenath De Mulder, student systeem- en
-    netwerkbeheer aan AP Hogeschool. Bekijk mijn projecten en neem contact op.">
-    <link rel="stylesheet" href="css/tailwind.css">
-    <link rel="stylesheet" href="css/test.css">
 
+    <title>Nenath De Mulder — portfolio van een student systeem- en netwerkbeheer</title>
+
+    <meta name="description" content="Portfolio van Nenath De Mulder, student systeem- en netwerkbeheer aan AP Hogeschool. Bekijk mijn projecten en neem contact op.">
+
+    <link rel="stylesheet" href="css/style2.css">
+    <link rel="stylesheet" href="css/test.css">
 </head>
 
 <body>
+
+    <!-- HEADER -->
     <header class="bg-blue-800 text-white p-4 shadow-md sticky top-0 z-50">
-        <div class="max-w-6xl mx-auto flex flex-wrap items-center justify-between gap-4">
-            
-           
-            <a href="index.html" class="flex items-center gap-3">
-    <img src="assets/images/LOGO.png" alt="Logo" class="h-8 w-auto">
-    <span class="font-bold">Nenath De Mulder</span>
-</a>
 
-            <nav class="flex flex-wrap items-center gap-4 text-sm font-medium">
-                <a href="index.html" class="underline font-bold hover:text-green-700">Home</a>
-                <a href="portfolio.html" class="hover:text-green-700 transition-colors">Portfolio</a>
-                <a href="projecten.html" class="hover:text-green-700 transition-colors">Projecten</a>
-                <a href="contact.html" class="hover:text-green-700 transition-colors">Contact</a>
-                <a href="test1.html" class="hover:text-green-700 transition-colors">test1</a>
-                <a href="test2.html" class="hover:text-green-700 transition-colors">test2</a>
-                <a href="test3.html" class="hover:text-green-700 transition-colors">test3</a>
-            </nav>
+        <div class="header-inner max-w-6xl mx-auto flex items-center justify-between gap-4">
 
-            
+            <!-- LOGO EN NAAM -->
+            <a href="index.html" class="flex items-center gap-4">
+
+                <img
+                    src="assets/images/LOGO.png"
+                    alt="Logo"
+                    class="header-logo"
+                >
+
+                <span class="font-bold text-3xl">
+                    Nenath De Mulder
+                </span>
+
+            </a>
+
+            <!-- HAMBURGERMENU -->
+            <div class="menu-container">
+
+                <!-- NAVIGATIE -->
+                <nav id="nav-menu" class="nav-menu">
+
+                    <a href="index.html" class="underline font-bold">
+                        Home
+                    </a>
+
+                    <a href="portfolio.html">
+                        Portfolio
+                    </a>
+
+                    <a href="projecten.html">
+                        Projecten
+                    </a>
+
+                    <a href="contact.html">
+                        Contact
+                    </a>
+
+                    <a href="test1.html">
+                        test1
+                    </a>
+
+                    <a href="test2.html">
+                        test2
+                    </a>
+
+                    <a href="test3.html">
+                        test3
+                    </a>
+
+                </nav>
+
+                <!-- DRIE STREEPJES -->
+                <button
+                    id="menu-toggle"
+                    class="menu-toggle"
+                    aria-label="Menu openen"
+                    aria-expanded="false"
+                    aria-controls="nav-menu"
+                >
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+
+            </div>
+
         </div>
+
     </header>
-    <main class="max-w-6xl w-full px-4 mx-auto flex-grow py-10">
-
-        
-        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-
-            <!-- LINKERKANT -->
-            <div class="md:col-span-2 space-y-6">
-
-            
-                <section>
-
-                    <h1 class="text-12xl font-bold text-blue-600 mb-4">
-                        <strong>Over mij</strong>
-                    </h1>
-
-                    <p class="text-blue-800 font-semibold text-lg">
-                        Student Systeem- en Netwerkbeheer aan AP Hogeschool
-                    </p>
-
-                </section>
 
 
-                
-                <section class="text-center bg-white p-6 rounded-lg border border-gray-400 shadow-sm leading-relaxed space-y-4 mb-4">
+    <!-- MAIN -->
+    
+<!-- MAIN -->
+<main class="max-w-6xl w-full px-4 mx-auto flex-grow py-10">
+
+    <div class="about-layout">
+
+        <!-- LINKERKOLOM: TITEL EN TEKST -->
+        <div class="left-column">
+
+            <!-- TITEL -->
+            <section class="page-title">
+
+                <h1 class="text-3xl font-bold text-black mb-4">
+                    <strong>Over mij</strong>
+                </h1>
+
+                <p class="text-blue-800 font-semibold text-lg">
+                    Student Systeem- en Netwerkbeheer aan AP Hogeschool
+                </p>
+
+            </section>
+
+
+            <!-- TEKSTKADERS -->
+            <div class="main-content space-y-6">
+
+                <!-- EERSTE TEKSTKADER -->
+                <section class="text-center bg-white p-6 rounded-lg border border-gray-400 shadow-sm leading-relaxed space-y-4">
 
                     <p>
                         Mijn naam is <strong>Nenath De Mulder</strong>
@@ -80,7 +142,7 @@
 
 
                 <!-- TWEEDE TEKSTKADER -->
-                <section class="text-center bg-white p-6 rounded-lg border border-gray-400 shadow-sm leading-relaxed space-y-4 mb-4">
+                <section class="text-center bg-white p-6 rounded-lg border border-gray-400 shadow-sm leading-relaxed space-y-4">
 
                     <p>
                         Mijn doel is om mij verder te ontwikkelen in
@@ -100,61 +162,103 @@
 
                 </section>
 
-                <section class="text-center bg-white p-6 rounded-lg border border-gray-400 shadow-sm leading-relaxed space-y-4">
+
+                <!-- DERDE TEKSTKADER -->
+                <section class="text-center bg-white p-6 rounded-lg border border-gray-400 shadow-sm leading-relaxed space-y-4 ">
 
                     <p>
-                        project/ fotos en verwijzing naar de projecten 
+                        Projecten, foto's en verwijzingen naar mijn projecten.
                     </p>
 
-                    
-
                 </section>
+
             </div>
-
-
-            <!-- RECHTERKANT: ASIDE -->
-            <aside class="bg-white p-6 rounded-lg border border-blue-600 shadow-sm self-start">
-
-                <!-- FOTO -->
-                <img
-                    src="assets/images/Nenath.jpeg"
-                    alt="Foto van Nenath De Mulder"
-                    class="w-full rounded-lg mb-4 object-cover"
-                >
-
-                <!-- TITEL -->
-                <h2 class="text-blue-600 font-semibold text-lg mb-2">
-                    <strong>Nenath De Mulder</strong>
-                </h2>
-
-                <!-- KORTE TEKST -->
-                <p class="leading-relaxed">
-                    
-                        Ik ben een 18-jarige student aan de 
-                        <a href="https://www.ap.be/" class="ap-link">
-                            <strong>AP Hogeschool</strong>
-                        </a>
-                        Ik volg de opleiding Systeem- en Netwerkbeheer en ben 
-                        gedreven om mijn kennis en vaardigheden voortdurend uit te breiden.
-                        Ik ben iemand die graag nieuwe dingen ontdekt, uitdagingen aangaat 
-                        en zichzelf blijft ontwikkelen.
-
-                        Tijdens mijn opleiding leer ik meer over computersystemen, 
-                        netwerken, IT-infrastructuur en cybersecurity. Ik vind het 
-                        interessant om problemen op te lossen en te ontdekken hoe 
-                        technologie achter de schermen werkt.
-
-                        Ik ben gemotiveerd om zowel zelfstandig als in teamverband 
-                        te werken. Mijn doel is om zoveel mogelijk ervaring op te doen, 
-                        nieuwe technieken te leren en mezelf verder te ontwikkelen 
-                        binnen de IT-sector.
-                    
-                </p>
-
-            </aside>
 
         </div>
 
-    </main>
+
+        <!-- RECHTERKANT: ASIDE -->
+        <aside class="profile-aside bg-white p-6 rounded-lg border border-blue-600 shadow-sm">
+
+            <img
+                src="assets/images/Nenath.jpeg"
+                alt="Foto van Nenath De Mulder"
+                class="w-full rounded-lg mb-4 object-cover"
+            >
+
+            <h2 class="text-blue-600 font-semibold text-lg mb-2">
+                <strong>Nenath De Mulder</strong>
+            </h2>
+
+            <p class="leading-relaxed">
+
+                Ik ben een 18-jarige student aan de
+
+                <a href="https://www.ap.be/" class="ap-link">
+                    <strong>AP Hogeschool</strong>
+                </a>.
+
+                Ik volg de opleiding Systeem- en Netwerkbeheer en ben
+                gedreven om mijn kennis en vaardigheden voortdurend uit te breiden.
+                Ik ben iemand die graag nieuwe dingen ontdekt, uitdagingen aangaat
+                en zichzelf blijft ontwikkelen.
+
+                Tijdens mijn opleiding leer ik meer over computersystemen,
+                netwerken, IT-infrastructuur en cybersecurity. Ik vind het
+                interessant om problemen op te lossen en te ontdekken hoe
+                technologie achter de schermen werkt.
+
+                Ik ben gemotiveerd om zowel zelfstandig als in teamverband
+                te werken. Mijn doel is om zoveel mogelijk ervaring op te doen,
+                nieuwe technieken te leren en mezelf verder te ontwikkelen
+                binnen de IT-sector.
+
+            </p>
+
+        </aside>
+
+    </div>
+
+</main>
+
+
+    <!-- JAVASCRIPT HAMBURGERMENU -->
+    <script>
+
+        const menuToggle = document.getElementById("menu-toggle");
+        const navMenu = document.getElementById("nav-menu");
+
+        // Menu openen en sluiten
+        menuToggle.addEventListener("click", function () {
+
+            navMenu.classList.toggle("active");
+
+            const isOpen = navMenu.classList.contains("active");
+
+            menuToggle.setAttribute("aria-expanded", isOpen);
+
+            menuToggle.setAttribute(
+                "aria-label",
+                isOpen ? "Menu sluiten" : "Menu openen"
+            );
+
+        });
+
+        // Menu sluiten wanneer je op een link klikt
+        navMenu.querySelectorAll("a").forEach(link => {
+
+            link.addEventListener("click", function () {
+
+                navMenu.classList.remove("active");
+
+                menuToggle.setAttribute("aria-expanded", "false");
+                menuToggle.setAttribute("aria-label", "Menu openen");
+
+            });
+
+        });
+
+    </script>
+
 </body>
 </html>
