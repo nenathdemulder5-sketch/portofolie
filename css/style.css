@@ -1,155 +1,96 @@
-:root {
-    --kleur-ap: #e6007e;
-    --font-kop: "Poppins", sans-serif;
 
-    --achtergrond: #ffffff;
-    --paars: #0d00ff;
-    --wit: #000000;
-}
-
-/* Algemene instellingen */
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
-
-body {
-    background-color: var(--achtergrond);
-    color: var(--wit);
-    font-family: Arial, sans-serif;
-    padding: 40px 5%;
-}
-
-/* HEADER */
-header {
+/* Slideshow */
+#slideshow {
     display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding-bottom: 60px;
-    border-bottom: 1px solid var(--paars);
+    width: 100%;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scroll-behavior: smooth;
+    scrollbar-width: none;
 }
 
-/* LOGO */
-.logo {
-    display: flex;
-    align-items: center;
-    gap: 25px;
-    font-size: 40px;
+#slideshow::-webkit-scrollbar {
+    display: none;
+}
+
+#slideshow figure {
+    flex: 0 0 100%;
+    width: 100%;
+    min-width: 100%;
+    scroll-snap-align: start;
+}
+
+/* Projectafbeeldingen */
+#slideshow img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+}
+
+/* Meer informatie knop */
+.info-knop {
+    display: inline-block;
+    padding: 14px 36px;
+    min-width: 210px;
+    border: 1px solid #888;
+    border-radius: 30px;
+    background: white;
+    color: #222;
+    text-align: center;
+    text-decoration: none;
+    font-size: 15px;
     font-weight: bold;
+    transition: 0.3s;
 }
 
-.logo-icon {
-    color: var(--paars);
-    font-size: 65px;
+.info-knop:hover {
+    background: #222;
+    color: white;
 }
 
-/* MENU */
-.menu-button {
-    background: transparent;
-    border: 1px solid var(--paars);
-    color: rgb(0, 0, 0);
-    font-size: 35px;
-    padding: 8px 18px;
-    border-radius: 10px;
+/* Navigatieknoppen */
+.bediening-knop,
+.dia-knop {
+    padding: 10px 20px;
+    border: 1px solid #aaa;
+    border-radius: 20px;
     cursor: pointer;
 }
 
-nav {
-    display: none;
+.dia-knop.actieve-dia {
+    background: #343fae;
+    color: white;
+}
+
+button:focus-visible,
+a:focus-visible {
+    outline: 3px solid #60a5fa;
+    outline-offset: 3px;
+}
+
+/* Meer ruimte onder de knop Meer informatie */
+#slideshow figcaption {
+    padding-bottom: 30px;
+}
+
+/* Ruimte tussen Meer informatie en Vorige/Volgende */
+#slideshow + div {
+    margin-top: 30px;
+}
+
+/* Ruimte tussen Vorige/Volgende en de cijfers */
+#slideshow + div + nav {
     margin-top: 20px;
+    padding-bottom: 15px;
 }
 
-nav.active {
-    display: block;
-}
-
-nav a {
-    display: inline-block;
-    color: rgb(0, 0, 0);
-    text-decoration: none;
-    margin-right: 25px;
-    padding: 10px;
-}
-
-nav a:hover {
-    color: var(--paars);
-}
-
-/* MAIN */
-main {
-    display: grid;
-    grid-template-columns: 2fr 1fr;
-    gap: 30px;
-    margin-top: 20px;
-}
-
-h1 {
-    color: var(--paars);
-    font-size: 45px;
-    margin-bottom: 10px;
-}
-
-.intro {
-    font-size: 20px;
+/* Meer ruimte tussen projecttekst en informatieknop */
+#slideshow figcaption p {
     margin-bottom: 25px;
 }
 
-h2 {
-    color: var(--paars);
-    margin-bottom: 25px;
-}
-
-/* INFO BOX */
-.info-box {
-    border: 1px solid var(--paars);
-    border-radius: 10px;
-    padding: 20px;
-    font-size: 20px;
-    line-height: 1.5;
-}
-
-/* PROFILE CARD */
-.profile-card {
-    border: 1px solid var(--paars);
-    border-radius: 10px;
-    padding: 30px;
-}
-
-.profile-card img {
-    width: 100%;
-    max-width: 300px;
-    height: 300px;
-    object-fit: cover;
-    border-radius: 10px;
-}
-
-.profile-card h2 {
-    margin-top: 10px;
-    margin-bottom: 15px;
-}
-
-.profile-card p {
-    font-size: 18px;
-    line-height: 1.5;
-}
-
-/* RESPONSIVE */
-@media (max-width: 800px) {
-    main {
-        grid-template-columns: 1fr;
-    }
-
-    .logo {
-        font-size: 25px;
-    }
-
-    header {
-        gap: 20px;
-        flex-wrap: wrap;
-    }
-
-    h1 {
-        font-size: 35px;
-    }
+/* Extra ruimte boven de informatieknop */
+#slideshow figcaption .mt-5 {
+    margin-top: 30px;
 }

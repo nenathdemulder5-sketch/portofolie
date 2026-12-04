@@ -12,6 +12,9 @@
 
     <link rel="stylesheet" href="css/style2.css">
     <link rel="stylesheet" href="css/test.css">
+    <link rel="stylesheet" href="css/style.css">
+    <script defer src="js/slideshow.js"></script>
+    <script defer src="js/script.js"></script>
 </head>
 
 <body>
@@ -163,6 +166,170 @@
                 </section>
 
 
+                            <!-- DERDE TEKSTKADER -->
+                            
+            <section id="projecten" class="mt-6 rounded-lg border border-gray-300 bg-white p-6">
+
+                <h2 class="text-2xl font-bold text-center">
+                    Mijn projecten
+                </h2>
+
+                <p class="mt-2 mb-6 text-center text-gray-700">
+                    Ontdek mijn projecten, foto's en realisaties.
+                </p>
+
+                <!-- SLIDESHOW -->
+                <div id="slideshow"
+                    tabindex="0"
+                    role="region"
+                    aria-label="Mijn projecten"
+                    class="flex snap-x snap-mandatory overflow-x-auto scroll-smooth rounded-lg border border-gray-300">
+
+                    <!-- PROJECT 1 -->
+                    <figure id="dia-1" class="w-full shrink-0 snap-center">
+
+                        <img src="assets/images/server.webp"
+                            alt="Project 1"
+                            width="1200"
+                            height="675"
+                            class="aspect-video w-full object-cover rounded-t-lg">
+
+                        <figcaption class="p-4 text-center">
+
+                            <h3 class="text-xl font-bold">
+                                Project 1
+                            </h3>
+
+                            <p class="mt-2 text-gray-700">
+                                Mijn eerste project. Hier vertel ik meer over
+                                wat ik gemaakt heb en welke technieken ik gebruikte.
+                            </p>
+
+                            <div class="mt-5">
+                                <a href="projecten/server.html"
+                                class="info-knop">
+                                    MEER INFORMATIE
+                                </a>
+                            </div>
+
+                        </figcaption>
+
+                    </figure>
+
+
+                    <!-- PROJECT 2 -->
+                    <figure id="dia-2" class="w-full shrink-0 snap-center">
+
+                        <img src="assets/images/server.webp"
+                            alt="Project 2"
+                            loading="lazy"
+                            width="1200"
+                            height="675"
+                            class="aspect-video w-full object-cover rounded-t-lg">
+
+                        <figcaption class="p-4 text-center">
+
+                            <h3 class="text-xl font-bold">
+                                Project 2
+                            </h3>
+
+                            <p class="mt-2 text-gray-700">
+                                Mijn tweede project. Hier vind je meer informatie
+                                over de uitvoering en het eindresultaat.
+                            </p>
+
+                            <div class="mt-5">
+                                <a href="projecten/website.html"
+                                class="info-knop">
+                                    MEER INFORMATIE
+                                </a>
+                            </div>
+
+                        </figcaption>
+
+                    </figure>
+
+
+                    <!-- PROJECT 3 -->
+                    <figure id="dia-3" class="w-full shrink-0 snap-center">
+
+                        <img src="assets/images/server.webp"
+                            alt="Project 3"
+                            loading="lazy"
+                            width="1200"
+                            height="675"
+                            class="aspect-video w-full object-cover rounded-t-lg">
+
+                        <figcaption class="p-4 text-center">
+
+                            <h3 class="text-xl font-bold">
+                                Project 3
+                            </h3>
+
+                            <p class="mt-2 text-gray-700">
+                                Mijn derde project. Bekijk hier mijn realisatie
+                                en ontdek hoe ik te werk ben gegaan.
+                            </p>
+
+                            <div class="mt-5">
+                                <a href="projecten/telefoon.html"
+                                class="info-knop">
+                                    MEER INFORMATIE
+                                </a>
+                            </div>
+
+                        </figcaption>
+
+                    </figure>
+
+                </div>
+
+
+                <!-- VORIGE EN VOLGENDE -->
+                <div class="mt-5 flex justify-center gap-4">
+
+                    <button type="button"
+                            id="vorige"
+                            class="rounded-full border border-gray-400 px-6 py-2 hover:bg-gray-200">
+                        Vorige
+                    </button>
+
+                    <button type="button"
+                            id="volgende"
+                            class="rounded-full border border-gray-400 px-6 py-2 hover:bg-gray-200">
+                        Volgende
+                    </button>
+
+                </div>
+
+
+                <!-- SLIDE SELECTIE -->
+                <nav aria-label="Kies een project"
+                    class="mt-4 flex justify-center gap-3">
+
+                    <button type="button"
+                            data-dia="0"
+                            class="dia-knop">
+                        1
+                    </button>
+
+                    <button type="button"
+                            data-dia="1"
+                            class="dia-knop">
+                        2
+                    </button>
+
+                    <button type="button"
+                            data-dia="2"
+                            class="dia-knop">
+                        3
+                    </button>
+
+                </nav>
+
+            </section>
+
+
                 <!-- DERDE TEKSTKADER -->
                 <section class="text-center bg-white p-6 rounded-lg border border-gray-400 shadow-sm leading-relaxed space-y-4 ">
 
@@ -221,44 +388,6 @@
 
 </main>
 
-
-    <!-- JAVASCRIPT HAMBURGERMENU -->
-    <script>
-
-        const menuToggle = document.getElementById("menu-toggle");
-        const navMenu = document.getElementById("nav-menu");
-
-        // Menu openen en sluiten
-        menuToggle.addEventListener("click", function () {
-
-            navMenu.classList.toggle("active");
-
-            const isOpen = navMenu.classList.contains("active");
-
-            menuToggle.setAttribute("aria-expanded", isOpen);
-
-            menuToggle.setAttribute(
-                "aria-label",
-                isOpen ? "Menu sluiten" : "Menu openen"
-            );
-
-        });
-
-        // Menu sluiten wanneer je op een link klikt
-        navMenu.querySelectorAll("a").forEach(link => {
-
-            link.addEventListener("click", function () {
-
-                navMenu.classList.remove("active");
-
-                menuToggle.setAttribute("aria-expanded", "false");
-                menuToggle.setAttribute("aria-label", "Menu openen");
-
-            });
-
-        });
-
-    </script>
 
 </body>
 </html>
