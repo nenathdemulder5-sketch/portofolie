@@ -1,0 +1,225 @@
+/* =========================
+   PAGINA-INDELING
+========================= */
+
+.container {
+    max-width: 1240px;
+    margin: 25px auto 45px;
+    padding: 0 15px;
+
+    display: grid;
+    grid-template-columns: 2fr 0.95fr;
+    gap: 25px;
+}
+
+.project-content h2 {
+    color: #3974c5;
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.project-content h3 {
+    color: #3974c5;
+    font-size: 17px;
+    margin-top: 25px;
+    margin-bottom: 12px;
+}
+
+.project-content p {
+    margin-bottom: 15px;
+}
+
+
+/* =========================
+   PROJECTAFBEELDINGEN
+========================= */
+
+.project-gallery {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 15px;
+}
+
+.project-gallery figure {
+    background-color: white;
+    padding: 8px;
+    border-radius: 5px;
+}
+
+.project-gallery img {
+    width: 100%;
+    max-height: 450px;
+    object-fit: contain;
+    display: block;
+}
+
+.project-gallery figcaption {
+    font-size: 12px;
+    margin-top: 8px;
+    color: #344054;
+}
+
+
+/* =========================
+   OPSOMMING
+========================= */
+
+.project-content ul {
+    padding-left: 20px;
+}
+
+.project-content li {
+    margin-bottom: 3px;
+}
+
+
+/* =========================
+   EXTRA INFORMATIE
+========================= */
+
+.info-cards {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+}
+
+.info-card {
+    background-color: white;
+    border: 1px solid #4779c5;
+    border-radius: 6px;
+    padding: 13px;
+    min-height: 120px;
+}
+
+.info-card h4 {
+    color: #3974c5;
+    margin-bottom: 5px;
+    font-size: 14px;
+}
+
+.info-card p {
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+
+/* =========================
+   ZIJBALK
+========================= */
+
+.sidebar {
+    background-color: white;
+    border: 1px solid #4779c5;
+    border-radius: 6px;
+    padding: 15px;
+}
+
+.sidebar h3 {
+    color: #3974c5;
+    font-size: 17px;
+    margin-bottom: 10px;
+}
+
+.sidebar ul {
+    padding-left: 20px;
+    margin-bottom: 15px;
+}
+
+.sidebar li {
+    margin-bottom: 3px;
+}
+
+.back-button {
+    display: inline-block;
+    background-color: #3974b8;
+    color: white;
+    text-decoration: none;
+    padding: 7px 12px;
+    border-radius: 5px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.back-button:hover {
+    background-color: #285b96;
+}
+
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+    max-width: 1240px;
+    margin: 0 auto;
+    padding: 15px;
+    border-top: 1px solid #4779c5;
+    text-align: center;
+    color: #667085;
+    font-size: 12px;
+}
+
+
+/* =========================
+   TABLET
+========================= */
+
+@media (max-width: 900px) {
+
+    .container {
+        grid-template-columns: 1fr;
+    }
+
+    .info-cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .sidebar {
+        order: -1;
+    }
+}
+
+
+/* =========================
+   MOBIEL
+========================= */
+
+@media (max-width: 600px) {
+
+    .header-inner {
+        flex-wrap: wrap;
+    }
+
+    .header-title h1 {
+        font-size: 19px;
+    }
+
+    nav {
+        width: 100%;
+        margin-left: 0;
+        justify-content: center;
+        gap: 20px;
+        padding-top: 10px;
+    }
+
+    .container {
+        margin-top: 15px;
+        padding: 0 12px;
+    }
+
+    .info-cards {
+        grid-template-columns: 1fr;
+    }
+
+    .project-content h2 {
+        font-size: 18px;
+    }
+
+    .project-gallery img {
+        max-height: 300px;
+    }
+
+    footer {
+        margin: 0 12px;
+    }
+}

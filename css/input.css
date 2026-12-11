@@ -1,1 +1,349 @@
-@import "tailwindcss";
+
+/* =========================================
+   PORTFOLIO - ALGEMEEN
+========================================= */
+
+.portfolio-main {
+    max-width: 1400px;
+    width: 94%;
+    margin: 0 auto;
+    padding: 35px 0;
+    color: #333333;
+}
+
+/* =========================================
+   HOOFDINDELING
+========================================= */
+
+.portfolio-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 2fr) minmax(260px, 1fr);
+    gap: 30px;
+    align-items: stretch;
+}
+
+/* =========================================
+   LINKERKANT
+========================================= */
+
+.portfolio-content {
+    min-width: 0;
+}
+
+.portfolio-content h1 {
+    font-size: 30px;
+    color: #5265b5;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.portfolio-content h2 {
+    font-size: 19px;
+    color: #5265b5;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.portfolio-intro {
+    font-size: 15px;
+    line-height: 1.6;
+    color: #444444;
+    margin-bottom: 25px;
+}
+
+/* =========================================
+   PROJECTEN LIJST
+========================================= */
+
+.projects-list {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+}
+
+/* =========================================
+   PROJECT KAARTEN
+========================================= */
+
+.project-card {
+    display: flex;
+    flex-direction: row-reverse;
+    align-items: center;
+    gap: 25px;
+
+    background-color: #ffffff;
+    border: 1px solid #7565c8;
+    border-radius: 9px;
+
+    padding: 18px;
+
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.06);
+}
+
+/* Even projecten: foto links */
+
+.project-card:nth-child(even) {
+    flex-direction: row;
+}
+
+/* =========================================
+   PROJECT FOTO
+========================================= */
+
+.project-image {
+    flex: 0 0 42%;
+    min-width: 0;
+}
+
+.project-image img {
+    display: block;
+
+    width: 100%;
+    height: 220px;
+
+    object-fit: cover;
+
+    border-radius: 7px;
+}
+
+/* =========================================
+   PROJECT TEKST
+========================================= */
+
+.project-info {
+    flex: 1;
+    min-width: 0;
+
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.project-info h3 {
+    color: #5265b5;
+    font-size: 21px;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.project-info p {
+    color: #444444;
+    font-size: 15px;
+    line-height: 1.7;
+    margin-bottom: 20px;
+}
+
+/* =========================================
+   MEER INFORMATIE KNOP
+========================================= */
+
+.project-button {
+    display: inline-block;
+
+    margin-top: auto;
+
+    background-color: #5265b5;
+    color: #ffffff;
+
+    padding: 11px 20px;
+
+    border-radius: 7px;
+
+    font-size: 14px;
+    font-weight: 600;
+
+    text-decoration: none;
+
+    transition: background-color 0.2s ease;
+}
+
+.project-button:hover {
+    background-color: #394b98;
+    color: #ffffff;
+}
+
+/* =========================================
+   RECHTERKANT - ACTIVITEITEN
+========================================= */
+
+.activities-aside {
+    background-color: #ffffff;
+
+    border: 1px solid #7565c8;
+    border-radius: 9px;
+
+    padding: 18px;
+
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+
+    min-width: 0;
+}
+
+.activities-aside > h2 {
+    color: #5265b5;
+    font-size: 22px;
+    font-weight: 700;
+}
+
+/* =========================================
+   ACTIVITEITEN
+========================================= */
+
+.activity-item {
+    width: 100%;
+}
+
+.activity-item h3 {
+    color: #5265b5;
+    font-size: 17px;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.activity-item img {
+    display: block;
+
+    width: 100%;
+    height: 230px;
+
+    object-fit: cover;
+
+    border-radius: 7px;
+    margin-bottom: 10px;
+}
+
+.activity-item p {
+    color: #444444;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+/* =========================================
+   FOOTER
+========================================= */
+
+.site-footer {
+    width: 94%;
+    max-width: 1400px;
+
+    margin: 30px auto 15px;
+    padding: 20px 0;
+
+    border-top: 1px solid #7565c8;
+
+    text-align: center;
+    color: #64748b;
+    font-size: 15px;
+}
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 950px) {
+
+    .portfolio-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .activities-aside {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        align-items: start;
+    }
+
+    .activities-aside > h2 {
+        grid-column: 1 / -1;
+    }
+
+    .activity-item img {
+        height: 200px;
+    }
+
+}
+
+/* =========================================
+   GSM
+========================================= */
+
+@media (max-width: 600px) {
+
+    .portfolio-main {
+        width: 92%;
+        padding: 25px 0;
+    }
+
+    .portfolio-content h1 {
+        font-size: 26px;
+    }
+
+    .portfolio-intro {
+        font-size: 14px;
+    }
+
+    .projects-list {
+        gap: 18px;
+    }
+
+    /* Foto ALTIJD eerst op gsm */
+    .project-card,
+    .project-card:nth-child(even) {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 15px;
+        padding: 14px;
+    }
+
+    .project-image {
+        flex: none;
+        width: 100%;
+    }
+
+    .project-image img {
+        width: 100%;
+        height: auto;
+        max-height: 260px;
+        aspect-ratio: 16 / 9;
+        object-fit: cover;
+    }
+
+    .project-info {
+        width: 100%;
+    }
+
+    .project-info h3 {
+        font-size: 19px;
+        margin-bottom: 8px;
+    }
+
+    .project-info p {
+        font-size: 14px;
+        margin-bottom: 15px;
+    }
+
+    .project-button {
+        width: 100%;
+        box-sizing: border-box;
+        text-align: center;
+    }
+
+    /* Activiteiten onder de projecten */
+    .activities-aside {
+        display: flex;
+        flex-direction: column;
+        padding: 15px;
+    }
+
+    .activity-item img {
+        height: auto;
+        aspect-ratio: 4 / 3;
+    }
+
+    .site-footer {
+        width: 92%;
+    }
+
+}
+

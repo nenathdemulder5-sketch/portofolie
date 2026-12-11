@@ -10,16 +10,19 @@
 
     <meta name="description" content="Portfolio van Nenath De Mulder, student systeem- en netwerkbeheer aan AP Hogeschool. Bekijk mijn projecten en neem contact op.">
 
+    <!-- CSS BESTANDEN -->
     <link rel="stylesheet" href="css/style2.css">
     <link rel="stylesheet" href="css/test.css">
     <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/input.css">
+    <link rel="stylesheet" href="css/aplink.css">
+
+    <!-- JAVASCRIPT BESTANDEN -->
     <script defer src="js/slideshow.js"></script>
     <script defer src="js/script.js"></script>
+
 </head>
-
-<body>
-
-    <!-- HEADER -->
+<!-- HEADER -->
     <header class="bg-blue-800 text-white p-4 shadow-md sticky top-0 z-50">
 
         <div class="header-inner max-w-6xl mx-auto flex items-center justify-between gap-4">
@@ -49,33 +52,51 @@
                         Home
                     </a>
 
-                    <a href="portfolio.html">
-                        Portfolio
-                    </a>
+                    <!-- PORTFOLIO DROPDOWN -->
+                    <div class="dropdown">
 
-                    <a href="projecten.html">
-                        Projecten
-                    </a>
+                        <a href="portfolio.html" class="dropdown-toggle">
+                            Portfolio
+                        </a>
 
+                        <div class="dropdown-menu">
+
+                            <a href="webwiz.html">
+                                WebWiz
+                            </a>
+
+                            <a href="projecten/windows-server.html">
+                                Windows Server
+                            </a>
+
+                            <a href="projecten/project3.html">
+                                Project 3
+                            </a>
+
+                            <a href="projecten/project4.html">
+                                Project 4
+                            </a>
+
+                            <a href="projecten/project5.html">
+                                Project 5
+                            </a>
+
+                            <a href="projecten/project6.html">
+                                Project 6
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                    <!-- CONTACT -->
                     <a href="contact.html">
                         Contact
                     </a>
 
-                    <a href="test1.html">
-                        test1
-                    </a>
-
-                    <a href="test2.html">
-                        test2
-                    </a>
-
-                    <a href="test3.html">
-                        test3
-                    </a>
-
                 </nav>
 
-                <!-- DRIE STREEPJES -->
+                <!-- HAMBURGER KNOP -->
                 <button
                     id="menu-toggle"
                     class="menu-toggle"
@@ -96,99 +117,96 @@
 
 
     <!-- MAIN -->
-    
-<!-- MAIN -->
-<main class="max-w-6xl w-full px-4 mx-auto flex-grow py-10">
+    <main class="max-w-6xl w-full px-4 mx-auto flex-grow py-10">
 
-    <div class="about-layout">
+        <div class="about-layout">
 
-        <!-- LINKERKOLOM: TITEL EN TEKST -->
-        <div class="left-column">
+            <!-- LINKERKOLOM -->
+            <div class="left-column">
 
-            <!-- TITEL -->
-            <section class="page-title">
+                <!-- TITEL -->
+                <section class="page-title">
 
-                <h1 class="text-3xl font-bold text-black mb-4">
-                    <strong>Over mij</strong>
-                </h1>
+                    <h1 class="text-3xl font-bold text-black mb-4">
+                        <strong>Over mij</strong>
+                    </h1>
 
-                <p class="text-blue-800 font-semibold text-lg">
-                    Student Systeem- en Netwerkbeheer aan AP Hogeschool
-                </p>
-
-            </section>
-
-
-            <!-- TEKSTKADERS -->
-            <div class="main-content space-y-6">
-
-                <!-- EERSTE TEKSTKADER -->
-                <section class="text-center bg-white p-6 rounded-lg border border-gray-400 shadow-sm leading-relaxed space-y-4">
-
-                    <p>
-                        Mijn naam is <strong>Nenath De Mulder</strong>
-                        en ik ben geïnteresseerd in de wereld van
-                        systeem- en netwerkbeheer. Ik ben iemand die
-                        graag bijleert, problemen probeert te begrijpen
-                        en op zoek gaat naar praktische oplossingen.
-                    </p>
-
-                    <p>
-                        Hoewel ik nog aan het begin van mijn opleiding
-                        en carrière sta, ben ik gemotiveerd om mijn
-                        kennis en vaardigheden verder uit te bouwen.
-                        Ik ben leergierig, nauwkeurig en geef niet snel
-                        op wanneer ik met een uitdaging geconfronteerd word.
+                    <p class="text-blue-800 font-semibold text-lg">
+                        Student Systeem- en Netwerkbeheer aan AP Hogeschool
                     </p>
 
                 </section>
 
 
-                <!-- TWEEDE TEKSTKADER -->
-                <section class="text-center bg-white p-6 rounded-lg border border-gray-400 shadow-sm leading-relaxed space-y-4">
+                <!-- TEKSTKADERS -->
+                <div class="main-content space-y-6">
 
-                    <p>
-                        Mijn doel is om mij verder te ontwikkelen in
-                        onderwerpen zoals netwerken, servers,
-                        cybersecurity, hardware en systeembeheer.
-                        Naarmate ik meer ervaring opdoe, wil ik ook
-                        relevante certificaten behalen om mijn kennis
-                        verder te onderbouwen.
-                    </p>
+                    <!-- EERSTE TEKSTKADER -->
+                    <section class="text-center bg-white p-6 rounded-lg border border-gray-400 shadow-sm leading-relaxed space-y-4">
 
-                    <p>
-                        Ik ben enthousiast om nieuwe dingen te leren,
-                        ervaring op te doen en mezelf stap voor stap
-                        te ontwikkelen tot een betrouwbare professional
-                        binnen de IT.
-                    </p>
+                        <p>
+                            Mijn naam is <strong>Nenath De Mulder</strong>
+                            en ik ben geïnteresseerd in de wereld van
+                            systeem- en netwerkbeheer. Ik ben iemand die
+                            graag bijleert, problemen probeert te begrijpen
+                            en op zoek gaat naar praktische oplossingen.
+                        </p>
 
-                </section>
+                        <p>
+                            Hoewel ik nog aan het begin van mijn opleiding
+                            en carrière sta, ben ik gemotiveerd om mijn
+                            kennis en vaardigheden verder uit te bouwen.
+                            Ik ben leergierig, nauwkeurig en geef niet snel
+                            op wanneer ik met een uitdaging geconfronteerd word.
+                        </p>
+
+                    </section>
 
 
-                            <!-- DERDE TEKSTKADER -->
-                            
-            <section id="projecten" class="mt-6 rounded-lg border border-gray-300 bg-white p-6">
+                    <!-- TWEEDE TEKSTKADER -->
+                    <section class="text-center bg-white p-6 rounded-lg border border-gray-400 shadow-sm leading-relaxed space-y-4">
 
-                <h2 class="text-2xl font-bold text-center">
-                    Mijn projecten
-                </h2>
+                        <p>
+                            Mijn doel is om mij verder te ontwikkelen in
+                            onderwerpen zoals netwerken, servers,
+                            cybersecurity, hardware en systeembeheer.
+                            Naarmate ik meer ervaring opdoe, wil ik ook
+                            relevante certificaten behalen om mijn kennis
+                            verder te onderbouwen.
+                        </p>
 
-                <p class="mt-2 mb-6 text-center text-gray-700">
-                    Ontdek mijn projecten, foto's en realisaties.
-                </p>
+                        <p>
+                            Ik ben enthousiast om nieuwe dingen te leren,
+                            ervaring op te doen en mezelf stap voor stap
+                            te ontwikkelen tot een betrouwbare professional
+                            binnen de IT.
+                        </p>
 
-                <!-- SLIDESHOW -->
-                <div id="slideshow"
-                    tabindex="0"
-                    role="region"
-                    aria-label="Mijn projecten"
-                    class="flex snap-x snap-mandatory overflow-x-auto scroll-smooth rounded-lg border border-gray-300">
+                    </section>
 
-                    <!-- PROJECT 1 -->
+
+                    <!-- PROJECTEN / SLIDESHOW -->
+                    <section id="projecten" class="mt-6 rounded-lg border border-gray-300 bg-white p-6">
+
+                        <h2 class="text-2xl font-bold text-center">
+                            Mijn projecten
+                        </h2>
+
+                        <p class="mt-2 mb-6 text-center text-gray-700">
+                            Ontdek mijn projecten, foto's en realisaties.
+                        </p>
+
+                        <!-- SLIDESHOW -->
+                        <div id="slideshow"
+                            tabindex="0"
+                            role="region"
+                            aria-label="Mijn projecten"
+                            class="flex snap-x snap-mandatory overflow-x-auto scroll-smooth rounded-lg border border-gray-300">
+
+                           <!-- PROJECT 1 -->
                     <figure id="dia-1" class="w-full shrink-0 snap-center">
 
-                        <img src="assets/images/server.webp"
+                        <img src="assets/images/webwizz-packet-tracer.png"
                             alt="Project 1"
                             width="1200"
                             height="675"
@@ -197,16 +215,15 @@
                         <figcaption class="p-4 text-center">
 
                             <h3 class="text-xl font-bold">
-                                Project 1
+                                WebWiz
                             </h3>
 
                             <p class="mt-2 text-gray-700">
-                                Mijn eerste project. Hier vertel ik meer over
-                                wat ik gemaakt heb en welke technieken ik gebruikte.
+                                Voor het vak Datacom en netwerken werkte ik samen met een medestudent aan het ontwerpen en uitwerken van een volledig bedrijfsnetwerk in Cisco Packet Tracer. Hierbij maakten we ook een racklayout, patchplan en aankooplijst.
                             </p>
 
                             <div class="mt-5">
-                                <a href="projecten/server.html"
+                                <a href="webwiz.html"
                                 class="info-knop">
                                     MEER INFORMATIE
                                 </a>
@@ -282,6 +299,102 @@
 
                     </figure>
 
+                    <!-- PROJECT 4 -->
+                    <figure id="dia-4" class="w-full shrink-0 snap-center">
+
+                        <img src="assets/images/server.webp"
+                            alt="Project 3"
+                            loading="lazy"
+                            width="1200"
+                            height="675"
+                            class="aspect-video w-full object-cover rounded-t-lg">
+
+                        <figcaption class="p-4 text-center">
+
+                            <h3 class="text-xl font-bold">
+                                Project 4
+                            </h3>
+
+                            <p class="mt-2 text-gray-700">
+                                Mijn derde project. Bekijk hier mijn realisatie
+                                en ontdek hoe ik te werk ben gegaan.
+                            </p>
+
+                            <div class="mt-5">
+                                <a href="projecten/telefoon.html"
+                                class="info-knop">
+                                    MEER INFORMATIE
+                                </a>
+                            </div>
+
+                        </figcaption>
+
+                    </figure>
+
+                    <!-- PROJECT 5 -->
+                    <figure id="dia-5" class="w-full shrink-0 snap-center">
+
+                        <img src="assets/images/server.webp"
+                            alt="Project 3"
+                            loading="lazy"
+                            width="1200"
+                            height="675"
+                            class="aspect-video w-full object-cover rounded-t-lg">
+
+                        <figcaption class="p-4 text-center">
+
+                            <h3 class="text-xl font-bold">
+                                Project 5
+                            </h3>
+
+                            <p class="mt-2 text-gray-700">
+                                Mijn derde project. Bekijk hier mijn realisatie
+                                en ontdek hoe ik te werk ben gegaan.
+                            </p>
+
+                            <div class="mt-5">
+                                <a href="projecten/telefoon.html"
+                                class="info-knop">
+                                    MEER INFORMATIE
+                                </a>
+                            </div>
+
+                        </figcaption>
+
+                    </figure>
+
+                    <!-- PROJECT 6 -->
+                    <figure id="dia-6" class="w-full shrink-0 snap-center">
+
+                        <img src="assets/images/server.webp"
+                            alt="Project 6"
+                            loading="lazy"
+                            width="1200"
+                            height="675"
+                            class="aspect-video w-full object-cover rounded-t-lg">
+
+                        <figcaption class="p-4 text-center">
+
+                            <h3 class="text-xl font-bold">
+                                Project 6
+                            </h3>
+
+                            <p class="mt-2 text-gray-700">
+                                Mijn derde project. Bekijk hier mijn realisatie
+                                en ontdek hoe ik te werk ben gegaan.
+                            </p>
+
+                            <div class="mt-5">
+                                <a href="projecten/telefoon.html"
+                                class="info-knop">
+                                    MEER INFORMATIE
+                                </a>
+                            </div>
+
+                        </figcaption>
+
+                    </figure>
+
                 </div>
 
 
@@ -324,20 +437,24 @@
                             class="dia-knop">
                         3
                     </button>
+                    <button type="button"
+                            data-dia="2"
+                            class="dia-knop">
+                        4
+                    </button>
+                    <button type="button"
+                            data-dia="2"
+                            class="dia-knop">
+                        5
+                    </button>
+                    <button type="button"
+                            data-dia="2"
+                            class="dia-knop">
+                        6
+                    </button>
 
                 </nav>
 
-            </section>
-
-
-                <!-- DERDE TEKSTKADER -->
-                <section class="text-center bg-white p-6 rounded-lg border border-gray-400 shadow-sm leading-relaxed space-y-4 ">
-
-                    <p>
-                        Projecten, foto's en verwijzingen naar mijn projecten.
-                    </p>
-
-                </section>
 
             </div>
 
@@ -390,4 +507,8 @@
 
 
 </body>
+
+     <footer class="site-footer">
+        <p>© Nenath De Mulder</p>
+    </footer>
 </html>

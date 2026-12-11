@@ -1,100 +1,527 @@
+
+<!DOCTYPE html>
 <html lang="nl-BE" class="scroll-smooth">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Home - Nenath De Mulder</title>
-    <link rel="stylesheet" href="css/tailwind.css">
-    
+
+    <title>Nenath De Mulder — portfolio van een student systeem- en netwerkbeheer</title>
+
+    <meta name="description" content="Portfolio van Nenath De Mulder, student systeem- en netwerkbeheer aan AP Hogeschool. Bekijk mijn projecten en neem contact op.">
+
+    <!-- CSS BESTANDEN -->
+    <link rel="stylesheet" href="css/style2.css">
+    <link rel="stylesheet" href="css/test.css">
+    <link rel="stylesheet" href="css/style.css">
+
+
+    <!-- JAVASCRIPT BESTANDEN -->
+    <script defer src="js/slideshow.js"></script>
+    <script defer src="js/script.js"></script>
+
 </head>
 
-<body class="bg-gray-50 text-gray-800 flex flex-col min-h-screen">
+<body>
 
-   
+    <!-- HEADER -->
     <header class="bg-blue-800 text-white p-4 shadow-md sticky top-0 z-50">
-        <div class="max-w-6xl mx-auto flex flex-wrap items-center justify-between gap-4">
-            
-            
-            <a href="#" class="flex items-center gap-3 hover:opacity-90 transition-opacity" title="Naar boven">
-                <img src="assets/images/LOGO.png" alt="Logo" class="h-8 w-auto object-contain">
-                <span class="font-bold text-lg tracking-wide">Nenath De Mulder</span>
+
+        <div class="header-inner max-w-6xl mx-auto flex items-center justify-between gap-4">
+
+            <!-- LOGO EN NAAM -->
+            <a href="index.html" class="flex items-center gap-4">
+
+                <img
+                    src="assets/images/LOGO.png"
+                    alt="Logo"
+                    class="header-logo"
+                >
+
+                <span class="font-bold text-3xl">
+                    Nenath De Mulder
+                </span>
+
             </a>
 
-            <nav class="flex flex-wrap items-center gap-4 text-sm font-medium">
-                <a href="index.html" class="font-bold hover:text-green-700 transition-colors">Home</a>
-                <a href="portfolio.html" class="hover:text-green-700 transition-colors">Portfolio</a>
-                <a href="projecten.html" class="hover:text-green-700 transition-colors">Projecten</a>
-                <a href="contact.html" class="underline hover:text-green-700 transition-colors">Contact</a>
-                <a href="test1.html" class="hover:text-green-700 transition-colors">test1</a>
-                <a href="test2.html" class="hover:text-green-700 transition-colors">test2</a>
-                <a href="test3.html" class="hover:text-green-700 transition-colors">test3</a>
-            </nav>
+            <!-- HAMBURGERMENU -->
+            <div class="menu-container">
+
+                <!-- NAVIGATIE -->
+                <nav id="nav-menu" class="nav-menu">
+
+                    <a href="index.html" class="underline font-bold">
+                        Home
+                    </a>
+
+                    <!-- PORTFOLIO DROPDOWN -->
+                    <div class="dropdown">
+
+                        <a href="portfolio.html" class="dropdown-toggle">
+                            Portfolio
+                        </a>
+
+                        <div class="dropdown-menu">
+
+                            <a href="webwiz.html">
+                                WebWiz
+                            </a>
+
+                            <a href="projecten/windows-server.html">
+                                Windows Server
+                            </a>
+
+                            <a href="projecten/project3.html">
+                                Project 3
+                            </a>
+
+                            <a href="projecten/project4.html">
+                                Project 4
+                            </a>
+
+                            <a href="projecten/project5.html">
+                                Project 5
+                            </a>
+
+                            <a href="projecten/project6.html">
+                                Project 6
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                    <!-- CONTACT -->
+                    <a href="contact.html">
+                        Contact
+                    </a>
+
+                </nav>
+
+                <!-- HAMBURGER KNOP -->
+                <button
+                    id="menu-toggle"
+                    class="menu-toggle"
+                    aria-label="Menu openen"
+                    aria-expanded="false"
+                    aria-controls="nav-menu"
+                >
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+
+            </div>
 
         </div>
-    </header>
-     <main class="max-w-2xl mx-auto px-4 py-8">
-        <h1 class="mb-4 text-3xl font-bold">Contact</h1>
-            <figure class="mb-6">
 
-    <a href="https://www.google.com/maps/place/Niel/@51.1061073,4.3165136,14.12z/data=!4m6!3m5!1s0x47c3f2059a584e8f:0x95a47d3e81798d24!8m2!3d51.1106688!4d4.3320448!16zL20vMDE0aDBf?entry=ttu&g_ep=EgoyMDI2MTAxOS4wIKXMDSoASAFQAw%3D%3D" class="flex items-center gap-3">
-        <img src="assets/images/Niel.png" alt="Het netwerkrek in de meterkast"
-                width="1200" height="800" class="w-full rounded-lg">
-            
-</a>
-        <figcaption class="mt-2 text-sm text-gray-600">Google maps,
-            april 2026.</figcaption>
-            </figure>
-                <ul class="mb-6 flex flex-col gap-2 text-gray-700">
-                    <li class="flex items-center gap-2">
-                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
-                    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
-                    class="size-5 text-green-700" aria-hidden="true">
-                    <path d="M5 13l4 4L19 7"/>
-                    </svg>
-                    Antwoord binnen twee werkdagen
-                    </li>
-                    <li class="flex items-center gap-2">
-                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
-                    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
-                    class="size-5 text-green-700" aria-hidden="true">
-                    <path d="M5 13l4 4L19 7"/>
-                    </svg>
-                    Bereikbaar via mijn studentenmail
-                    </li>
-                    </ul>
-            <div class="flex flex-wrap items-center gap-3">
-                     <a href="mailto:lotte.peeters@student.ap.be" class="inline-flex items-center
-                    gap-2 rounded-lg bg-blue-700 px-4 py-2 text-white hover:bg-blue-800">
-                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
-                    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
-                    class="size-5" aria-hidden="true">
-                    <rect x="3" y="5" width="18" height="14" rx="2"/>
-                    <path d="m3 7 9 6 9-6"/>
-                    </svg>
-                    Stuur me een mail
-                    </a>
-                <a href="projecten.html" class="inline-flex items-center gap-2 rounded-lg border
-                border-gray-300 bg-white px-4 py-2 text-gray-800 hover:bg-gray-100">
-                Bekijk mijn projecten
-                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
-                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
-                class="size-5" aria-hidden="true">
-                <path d="M5 12h14M13 6l6 6-6 6"/>
-                </svg>
-                </a>
-                    <a href="mailto:lotte.peeters@student.ap.be" class="inline-flex rounded-full p-2
-                    text-blue-700 hover:bg-blue-50">
-                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
-                    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
-                    class="size-6" aria-hidden="true">
-                    <rect x="3" y="5" width="18" height="14" rx="2"/>
-                    <path d="m3 7 9 6 9-6"/>
-                    </svg>
-                    <span class="sr-only">Stuur me een e-mail</span>
-                    </a>
-</div>
+    </header>
+
+
+    <!-- MAIN -->
+    <main class="max-w-6xl w-full px-4 mx-auto flex-grow py-10">
+
+        <div class="about-layout">
+
+            <!-- LINKERKOLOM -->
+            <div class="left-column">
+
+                <!-- TITEL -->
+                <section class="page-title">
+
+                    <h1 class="text-3xl font-bold text-black mb-4">
+                        <strong>Over mij</strong>
+                    </h1>
+
+                    <p class="text-blue-800 font-semibold text-lg">
+                        Student Systeem- en Netwerkbeheer aan AP Hogeschool
+                    </p>
+
+                </section>
+
+
+                <!-- TEKSTKADERS -->
+                <div class="main-content space-y-6">
+
+                    <!-- EERSTE TEKSTKADER -->
+                    <section class="text-center bg-white p-6 rounded-lg border border-gray-400 shadow-sm leading-relaxed space-y-4">
+
+                        <p>
+                            Mijn naam is <strong>Nenath De Mulder</strong>
+                            en ik ben geïnteresseerd in de wereld van
+                            systeem- en netwerkbeheer. Ik ben iemand die
+                            graag bijleert, problemen probeert te begrijpen
+                            en op zoek gaat naar praktische oplossingen.
+                        </p>
+
+                        <p>
+                            Hoewel ik nog aan het begin van mijn opleiding
+                            en carrière sta, ben ik gemotiveerd om mijn
+                            kennis en vaardigheden verder uit te bouwen.
+                            Ik ben leergierig, nauwkeurig en geef niet snel
+                            op wanneer ik met een uitdaging geconfronteerd word.
+                        </p>
+
+                    </section>
+
+
+                    <!-- TWEEDE TEKSTKADER -->
+                    <section class="text-center bg-white p-6 rounded-lg border border-gray-400 shadow-sm leading-relaxed space-y-4">
+
+                        <p>
+                            Mijn doel is om mij verder te ontwikkelen in
+                            onderwerpen zoals netwerken, servers,
+                            cybersecurity, hardware en systeembeheer.
+                            Naarmate ik meer ervaring opdoe, wil ik ook
+                            relevante certificaten behalen om mijn kennis
+                            verder te onderbouwen.
+                        </p>
+
+                        <p>
+                            Ik ben enthousiast om nieuwe dingen te leren,
+                            ervaring op te doen en mezelf stap voor stap
+                            te ontwikkelen tot een betrouwbare professional
+                            binnen de IT.
+                        </p>
+
+                    </section>
+
+
+                    <!-- PROJECTEN / SLIDESHOW -->
+                    <section id="projecten" class="mt-6 rounded-lg border border-gray-300 bg-white p-6">
+
+                        <h2 class="text-2xl font-bold text-center">
+                            Mijn projecten
+                        </h2>
+
+                        <p class="mt-2 mb-6 text-center text-gray-700">
+                            Ontdek mijn projecten, foto's en realisaties.
+                        </p>
+
+                        <!-- SLIDESHOW -->
+                        <div id="slideshow"
+                            tabindex="0"
+                            role="region"
+                            aria-label="Mijn projecten"
+                            class="flex snap-x snap-mandatory overflow-x-auto scroll-smooth rounded-lg border border-gray-300">
+
+                           <!-- PROJECT 1 -->
+                    <figure id="dia-1" class="w-full shrink-0 snap-center">
+
+                        <img src="assets/images/webwizz-packet-tracer.png"
+                            alt="Project 1"
+                            width="1200"
+                            height="675"
+                            class="aspect-video w-full object-cover rounded-t-lg">
+
+                        <figcaption class="p-4 text-center">
+
+                            <h3 class="text-xl font-bold">
+                                WebWiz
+                            </h3>
+
+                            <p class="mt-2 text-gray-700">
+                                Voor het vak Datacom en netwerken werkte ik samen met een medestudent aan het ontwerpen en uitwerken van een volledig bedrijfsnetwerk in Cisco Packet Tracer. Hierbij maakten we ook een racklayout, patchplan en aankooplijst.
+                            </p>
+
+                            <div class="mt-5">
+                                <a href="webwiz.html"
+                                class="info-knop">
+                                    MEER INFORMATIE
+                                </a>
+                            </div>
+
+                        </figcaption>
+
+                    </figure>
+
+
+                    <!-- PROJECT 2 -->
+                    <figure id="dia-2" class="w-full shrink-0 snap-center">
+
+                        <img src="assets/images/server.webp"
+                            alt="Project 2"
+                            loading="lazy"
+                            width="1200"
+                            height="675"
+                            class="aspect-video w-full object-cover rounded-t-lg">
+
+                        <figcaption class="p-4 text-center">
+
+                            <h3 class="text-xl font-bold">
+                                Project 2
+                            </h3>
+
+                            <p class="mt-2 text-gray-700">
+                                Mijn tweede project. Hier vind je meer informatie
+                                over de uitvoering en het eindresultaat.
+                            </p>
+
+                            <div class="mt-5">
+                                <a href="projecten/website.html"
+                                class="info-knop">
+                                    MEER INFORMATIE
+                                </a>
+                            </div>
+
+                        </figcaption>
+
+                    </figure>
+
+
+                    <!-- PROJECT 3 -->
+                    <figure id="dia-3" class="w-full shrink-0 snap-center">
+
+                        <img src="assets/images/server.webp"
+                            alt="Project 3"
+                            loading="lazy"
+                            width="1200"
+                            height="675"
+                            class="aspect-video w-full object-cover rounded-t-lg">
+
+                        <figcaption class="p-4 text-center">
+
+                            <h3 class="text-xl font-bold">
+                                Project 3
+                            </h3>
+
+                            <p class="mt-2 text-gray-700">
+                                Mijn derde project. Bekijk hier mijn realisatie
+                                en ontdek hoe ik te werk ben gegaan.
+                            </p>
+
+                            <div class="mt-5">
+                                <a href="projecten/telefoon.html"
+                                class="info-knop">
+                                    MEER INFORMATIE
+                                </a>
+                            </div>
+
+                        </figcaption>
+
+                    </figure>
+
+                    <!-- PROJECT 4 -->
+                    <figure id="dia-4" class="w-full shrink-0 snap-center">
+
+                        <img src="assets/images/server.webp"
+                            alt="Project 3"
+                            loading="lazy"
+                            width="1200"
+                            height="675"
+                            class="aspect-video w-full object-cover rounded-t-lg">
+
+                        <figcaption class="p-4 text-center">
+
+                            <h3 class="text-xl font-bold">
+                                Project 4
+                            </h3>
+
+                            <p class="mt-2 text-gray-700">
+                                Mijn derde project. Bekijk hier mijn realisatie
+                                en ontdek hoe ik te werk ben gegaan.
+                            </p>
+
+                            <div class="mt-5">
+                                <a href="projecten/telefoon.html"
+                                class="info-knop">
+                                    MEER INFORMATIE
+                                </a>
+                            </div>
+
+                        </figcaption>
+
+                    </figure>
+
+                    <!-- PROJECT 5 -->
+                    <figure id="dia-5" class="w-full shrink-0 snap-center">
+
+                        <img src="assets/images/server.webp"
+                            alt="Project 3"
+                            loading="lazy"
+                            width="1200"
+                            height="675"
+                            class="aspect-video w-full object-cover rounded-t-lg">
+
+                        <figcaption class="p-4 text-center">
+
+                            <h3 class="text-xl font-bold">
+                                Project 5
+                            </h3>
+
+                            <p class="mt-2 text-gray-700">
+                                Mijn derde project. Bekijk hier mijn realisatie
+                                en ontdek hoe ik te werk ben gegaan.
+                            </p>
+
+                            <div class="mt-5">
+                                <a href="projecten/telefoon.html"
+                                class="info-knop">
+                                    MEER INFORMATIE
+                                </a>
+                            </div>
+
+                        </figcaption>
+
+                    </figure>
+
+                    <!-- PROJECT 6 -->
+                    <figure id="dia-6" class="w-full shrink-0 snap-center">
+
+                        <img src="assets/images/server.webp"
+                            alt="Project 6"
+                            loading="lazy"
+                            width="1200"
+                            height="675"
+                            class="aspect-video w-full object-cover rounded-t-lg">
+
+                        <figcaption class="p-4 text-center">
+
+                            <h3 class="text-xl font-bold">
+                                Project 6
+                            </h3>
+
+                            <p class="mt-2 text-gray-700">
+                                Mijn derde project. Bekijk hier mijn realisatie
+                                en ontdek hoe ik te werk ben gegaan.
+                            </p>
+
+                            <div class="mt-5">
+                                <a href="projecten/telefoon.html"
+                                class="info-knop">
+                                    MEER INFORMATIE
+                                </a>
+                            </div>
+
+                        </figcaption>
+
+                    </figure>
+
+                </div>
+
+
+                <!-- VORIGE EN VOLGENDE -->
+                <div class="mt-5 flex justify-center gap-4">
+
+                    <button type="button"
+                            id="vorige"
+                            class="rounded-full border border-gray-400 px-6 py-2 hover:bg-gray-200">
+                        Vorige
+                    </button>
+
+                    <button type="button"
+                            id="volgende"
+                            class="rounded-full border border-gray-400 px-6 py-2 hover:bg-gray-200">
+                        Volgende
+                    </button>
+
+                </div>
+
+
+                <!-- SLIDE SELECTIE -->
+                <nav aria-label="Kies een project"
+                    class="mt-4 flex justify-center gap-3">
+
+                    <button type="button"
+                            data-dia="0"
+                            class="dia-knop">
+                        1
+                    </button>
+
+                    <button type="button"
+                            data-dia="1"
+                            class="dia-knop">
+                        2
+                    </button>
+
+                    <button type="button"
+                            data-dia="2"
+                            class="dia-knop">
+                        3
+                    </button>
+                    <button type="button"
+                            data-dia="2"
+                            class="dia-knop">
+                        4
+                    </button>
+                    <button type="button"
+                            data-dia="2"
+                            class="dia-knop">
+                        5
+                    </button>
+                    <button type="button"
+                            data-dia="2"
+                            class="dia-knop">
+                        6
+                    </button>
+
+                </nav>
+
+            </section>
+
+
+                <!-- DERDE TEKSTKADER -->
+                <section class="text-center bg-white p-6 rounded-lg border border-gray-400 shadow-sm leading-relaxed space-y-4 ">
+
+                    <p>
+                        Projecten, foto's en verwijzingen naar mijn projecten.
+                    </p>
+
+                </section>
+
+            </div>
+
+        </div>
+
+
+        <!-- RECHTERKANT: ASIDE -->
+        <aside class="profile-aside bg-white p-6 rounded-lg border border-blue-600 shadow-sm">
+
+            <img
+                src="assets/images/Nenath.jpeg"
+                alt="Foto van Nenath De Mulder"
+                class="w-full rounded-lg mb-4 object-cover"
+            >
+
+            <h2 class="text-blue-600 font-semibold text-lg mb-2">
+                <strong>Nenath De Mulder</strong>
+            </h2>
+
+            <p class="leading-relaxed">
+
+                Ik ben een 18-jarige student aan de
+
+                <a href="https://www.ap.be/" class="ap-link">
+                    <strong>AP Hogeschool</strong>
+                </a>.
+
+                Ik volg de opleiding Systeem- en Netwerkbeheer en ben
+                gedreven om mijn kennis en vaardigheden voortdurend uit te breiden.
+                Ik ben iemand die graag nieuwe dingen ontdekt, uitdagingen aangaat
+                en zichzelf blijft ontwikkelen.
+
+                Tijdens mijn opleiding leer ik meer over computersystemen,
+                netwerken, IT-infrastructuur en cybersecurity. Ik vind het
+                interessant om problemen op te lossen en te ontdekken hoe
+                technologie achter de schermen werkt.
+
+                Ik ben gemotiveerd om zowel zelfstandig als in teamverband
+                te werken. Mijn doel is om zoveel mogelijk ervaring op te doen,
+                nieuwe technieken te leren en mezelf verder te ontwikkelen
+                binnen de IT-sector.
+
+            </p>
+
+        </aside>
+
+    </div>
 
 </main>
 
+
 </body>
 
+     <footer class="site-footer">
+        <p>© Nenath De Mulder</p>
+    </footer>
 </html>

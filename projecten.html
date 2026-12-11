@@ -4,7 +4,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>portfolio</title>
-    <link rel="stylesheet" href="css/tailwind.css">
+    <link rel="stylesheet" href="css/style2.css">
+
     
 </head>
 
@@ -12,26 +13,77 @@
 
 
     <header class="bg-blue-800 text-white p-4 shadow-md sticky top-0 z-50">
-        <div class="max-w-6xl mx-auto flex flex-wrap items-center justify-between gap-4">
-            
-    
-            <a href="index.html" class="flex items-center gap-3">
-    <img src="assets/images/LOGO.png" alt="Logo" class="h-8 w-auto">
-    <span class="font-bold">Nenath De Mulder</span>
-</a>
+
+        <div class="header-inner max-w-6xl mx-auto flex items-center justify-between gap-4">
+
+            <!-- LOGO EN NAAM -->
+            <a href="index.html" class="flex items-center gap-4">
+
+                <img
+                    src="assets/images/LOGO.png"
+                    alt="Logo"
+                    class="header-logo"
+                >
+
+                <span class="font-bold text-3xl">
+                    Nenath De Mulder
+                </span>
+
             </a>
 
-            <nav class="flex flex-wrap items-center gap-4 text-sm font-medium">
-                <a href="index.html" class="font-bold hover:text-green-700">Home</a>
-                <a href="portfolio.html" class=" hover:text-green-700 transition-colors">Portfolio</a>
-                <a href="projecten.html" class=" hover:text-green-700 transition-colors">Projecten</a>
-                <a href="contact.html" class="hover:text-green-700 transition-colors">Contact</a>
-                <a href="test1.html" class="hover:text-green-700 transition-colors">test1</a>
-                <a href="test2.html" class="underline hover:text-green-700 transition-colors">test2</a>
-                <a href="test3.html" class="hover:text-green-700 transition-colors">test3</a>
-            </nav>
+            <!-- HAMBURGERMENU -->
+            <div class="menu-container">
+
+                <!-- NAVIGATIE -->
+                <nav id="nav-menu" class="nav-menu">
+
+                    <a href="index.html" class="underline font-bold">
+                        Home
+                    </a>
+
+                    <a href="portfolio.html">
+                        Portfolio
+                    </a>
+
+                    <a href="projecten.html">
+                        Projecten
+                    </a>
+
+                    <a href="contact.html">
+                        Contact
+                    </a>
+
+                    <a href="test1.html">
+                        test1
+                    </a>
+
+                    <a href="test2.html">
+                        test2
+                    </a>
+
+                    <a href="test3.html">
+                        test3
+                    </a>
+
+                </nav>
+
+                <!-- DRIE STREEPJES -->
+                <button
+                    id="menu-toggle"
+                    class="menu-toggle"
+                    aria-label="Menu openen"
+                    aria-expanded="false"
+                    aria-controls="nav-menu"
+                >
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+
+            </div>
 
         </div>
+
     </header>
     <body class="bg-gray-50 text-gray-800">
     <main class="max-w-6xl mx-auto px-4 py-8">
@@ -169,4 +221,7 @@
 
     </main>
 </body>
+<footer class="site-footer">
+        <p>© Nenath De Mulder</p>
+    </footer>
 </html>

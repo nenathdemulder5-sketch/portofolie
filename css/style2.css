@@ -59,7 +59,7 @@
 }
 
 .nav-menu a:hover {
-    color: #70ff9b;
+    color: #000000;
 }
 /*! tailwindcss v4.3.5 | MIT License | https://tailwindcss.com */
 @layer properties;
@@ -987,7 +987,7 @@
 }
 
 .nav-menu a:hover {
-    color: #14532d;
+    color: #000000;
     text-decoration: underline;
     text-underline-offset: 5px;
 }
@@ -1098,7 +1098,7 @@
 /* Actieve pagina en hover */
 .nav-menu a.active,
 .nav-menu a:hover {
-    color: #0d7637;
+    color: #000000;
     text-decoration: underline;
     text-decoration-thickness: 2px;
     text-underline-offset: 5px;
@@ -1351,4 +1351,113 @@
         width: 100%;
     }
 
+}
+/* Footer */
+.site-footer {
+    width: 100%;
+    border-top: 1px solid #7770ff;
+    padding: 10px 10px;
+    text-align: center;
+    margin-top: 40px;
+}
+
+.site-footer p {
+    margin: 0;
+    font-size: 10px;
+    color: #7770ff;
+}
+/* Slideshow */
+#slideshow {
+    display: flex;
+    width: 100%;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scroll-behavior: smooth;
+    scrollbar-width: none;
+}
+
+#slideshow::-webkit-scrollbar {
+    display: none;
+}
+
+#slideshow figure {
+    flex: 0 0 100%;
+    width: 100%;
+    min-width: 100%;
+    scroll-snap-align: start;
+}
+
+/* Projectafbeeldingen */
+#slideshow img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+}
+
+/* Meer informatie knop */
+.info-knop {
+    display: inline-block;
+    padding: 14px 36px;
+    min-width: 210px;
+    border: 1px solid #888;
+    border-radius: 30px;
+    background: white;
+    color: #222;
+    text-align: center;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.info-knop:hover {
+    background: #222;
+    color: white;
+}
+
+/* Navigatieknoppen */
+.bediening-knop,
+.dia-knop {
+    padding: 10px 20px;
+    border: 1px solid #aaa;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+.dia-knop.actieve-dia {
+    background: #343fae;
+    color: white;
+}
+
+button:focus-visible,
+a:focus-visible {
+    outline: 3px solid #60a5fa;
+    outline-offset: 3px;
+}
+
+/* Meer ruimte onder de knop Meer informatie */
+#slideshow figcaption {
+    padding-bottom: 30px;
+}
+
+/* Ruimte tussen Meer informatie en Vorige/Volgende */
+#slideshow + div {
+    margin-top: 30px;
+}
+
+/* Ruimte tussen Vorige/Volgende en de cijfers */
+#slideshow + div + nav {
+    margin-top: 20px;
+    padding-bottom: 15px;
+}
+
+/* Meer ruimte tussen projecttekst en informatieknop */
+#slideshow figcaption p {
+    margin-bottom: 25px;
+}
+
+/* Extra ruimte boven de informatieknop */
+#slideshow figcaption .mt-5 {
+    margin-top: 30px;
 }

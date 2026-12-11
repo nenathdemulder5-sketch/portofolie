@@ -1,96 +1,81 @@
 
-/* Slideshow */
-#slideshow {
-    display: flex;
-    width: 100%;
-    overflow-x: auto;
-    scroll-snap-type: x mandatory;
-    scroll-behavior: smooth;
-    scrollbar-width: none;
+/* =========================================
+   PORTFOLIO DROPDOWN MENU
+========================================= */
+
+.dropdown {
+    position: relative;
 }
 
-#slideshow::-webkit-scrollbar {
+/* Dropdownmenu */
+.dropdown-menu {
     display: none;
+
+    position: absolute;
+    top: 100%;
+    left: 50%;
+    transform: translateX(-50%);
+
+    min-width: 320px;
+
+    
+    background-color: #1e40af;
+
+    border-radius: 15px;
+    padding: 10px 0;
+
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.25);
+
+    z-index: 1000;
 }
 
-#slideshow figure {
-    flex: 0 0 100%;
-    width: 100%;
-    min-width: 100%;
-    scroll-snap-align: start;
-}
-
-/* Projectafbeeldingen */
-#slideshow img {
+/* Dropdown openen bij hover */
+.dropdown:hover .dropdown-menu,
+.dropdown:focus-within .dropdown-menu {
     display: block;
-    width: 100%;
-    aspect-ratio: 16 / 9;
-    object-fit: cover;
 }
 
-/* Meer informatie knop */
-.info-knop {
-    display: inline-block;
-    padding: 14px 36px;
-    min-width: 210px;
-    border: 1px solid #888;
-    border-radius: 30px;
-    background: white;
-    color: #222;
-    text-align: center;
+/* Projectlinks */
+#nav-menu .dropdown-menu a {
+    display: block;
+
+    padding: 15px 20px;
+
+    color: white !important;
+
     text-decoration: none;
-    font-size: 15px;
-    font-weight: bold;
-    transition: 0.3s;
+    font-size: 18px;
+    font-weight: 500;
+
+    white-space: nowrap;
+
+    transition: background-color 0.2s ease;
 }
 
-.info-knop:hover {
-    background: #222;
-    color: white;
+/* Hover op projecten */
+#nav-menu .dropdown-menu a:hover {
+    color: black !important;
+    background-color: rgba(255, 255, 255, 0.2);
 }
 
-/* Navigatieknoppen */
-.bediening-knop,
-.dia-knop {
-    padding: 10px 20px;
-    border: 1px solid #aaa;
-    border-radius: 20px;
-    cursor: pointer;
+/* Focus voor toetsenbord */
+#nav-menu .dropdown-menu a:focus-visible {
+    outline: 2px solid white;
+    outline-offset: -2px;
 }
 
-.dia-knop.actieve-dia {
-    background: #343fae;
-    color: white;
-}
+/* =========================================
+   MOBIELE WEERGAVE
+========================================= */
 
-button:focus-visible,
-a:focus-visible {
-    outline: 3px solid #60a5fa;
-    outline-offset: 3px;
-}
+@media (max-width: 700px) {
 
-/* Meer ruimte onder de knop Meer informatie */
-#slideshow figcaption {
-    padding-bottom: 30px;
-}
+    .dropdown-menu {
+        position: static;
+        transform: none;
+        min-width: 100%;
+        box-shadow: none;
+        margin-top: 5px;
+    }
 
-/* Ruimte tussen Meer informatie en Vorige/Volgende */
-#slideshow + div {
-    margin-top: 30px;
-}
-
-/* Ruimte tussen Vorige/Volgende en de cijfers */
-#slideshow + div + nav {
-    margin-top: 20px;
-    padding-bottom: 15px;
-}
-
-/* Meer ruimte tussen projecttekst en informatieknop */
-#slideshow figcaption p {
-    margin-bottom: 25px;
-}
-
-/* Extra ruimte boven de informatieknop */
-#slideshow figcaption .mt-5 {
-    margin-top: 30px;
 }

@@ -1,0 +1,310 @@
+
+<!DOCTYPE html>
+<html lang="nl-BE">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Nenath De Mulder — portfolio van een student systeem- en netwerkbeheer</title>
+
+    <meta name="description" content="Portfolio van Nenath De Mulder, student systeem- en netwerkbeheer aan AP Hogeschool. Bekijk mijn projecten en neem contact op.">
+
+    <!-- CSS BESTANDEN -->
+    <link rel="stylesheet" href="css/style2.css">
+    <link rel="stylesheet" href="css/test.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/webwizcss.css">
+
+
+    <!-- JAVASCRIPT BESTANDEN -->
+    <script defer src="js/slideshow.js"></script>
+    <script defer src="js/script.js"></script>
+    
+
+</head>
+
+<body>
+
+   <!-- HEADER -->
+    <header class="bg-blue-800 text-white p-4 shadow-md sticky top-0 z-50">
+
+        <div class="header-inner max-w-6xl mx-auto flex items-center justify-between gap-4">
+
+            <!-- LOGO EN NAAM -->
+            <a href="index.html" class="flex items-center gap-4">
+
+                <img
+                    src="assets/images/LOGO.png"
+                    alt="Logo"
+                    class="header-logo"
+                >
+
+                <span class="font-bold text-3xl">
+                    Nenath De Mulder
+                </span>
+
+            </a>
+
+            <!-- HAMBURGERMENU -->
+            <div class="menu-container">
+
+                <!-- NAVIGATIE -->
+                <nav id="nav-menu" class="nav-menu">
+
+                    <a href="index.html" class="underline font-bold">
+                        Home
+                    </a>
+
+                    <!-- PORTFOLIO DROPDOWN -->
+                    <div class="dropdown">
+
+                        <a href="portfolio.html" class="dropdown-toggle">
+                            Portfolio
+                        </a>
+
+                        <div class="dropdown-menu">
+
+                            <a href="webwiz.html">
+                                WebWiz
+                            </a>
+
+                            <a href="projecten/windows-server.html">
+                                Windows Server
+                            </a>
+
+                            <a href="projecten/project3.html">
+                                Project 3
+                            </a>
+
+                            <a href="projecten/project4.html">
+                                Project 4
+                            </a>
+
+                            <a href="projecten/project5.html">
+                                Project 5
+                            </a>
+
+                            <a href="projecten/project6.html">
+                                Project 6
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                    <!-- CONTACT -->
+                    <a href="contact.html">
+                        Contact
+                    </a>
+
+                </nav>
+
+                <!-- HAMBURGER KNOP -->
+                <button
+                    id="menu-toggle"
+                    class="menu-toggle"
+                    aria-label="Menu openen"
+                    aria-expanded="false"
+                    aria-controls="nav-menu"
+                >
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+
+            </div>
+
+        </div>
+
+    </header>
+
+
+   
+<!-- HOOFDINHOUD -->
+<main class="container">
+
+    <!-- PROJECTINHOUD -->
+    <section class="project-content">
+
+        <h2>WebWiz: netwerk voor een kantoorgebouw</h2>
+
+        <p>
+            Voor het vak Datacom en netwerken ontwierp ik samen met
+            een medestudent het volledige netwerk voor het fictieve
+            bedrijf WebWiz. We bouwden het netwerk in Cisco Packet
+            Tracer en werkten het daarna uit op papier: hoe het rack
+            eruitziet, welke kabel waar binnenkomt en wat alles kost.
+        </p>
+
+        <!-- PROJECT IN BEELD -->
+        <h3>Het project in beeld</h3>
+
+        <div class="project-gallery">
+
+            <figure>
+                <img src="assets/images/webwiz-dag1.png"
+                    alt="Netwerkplan van WebWiz in Cisco Packet Tracer">
+
+                <figcaption>
+                    Dia 1 van 4: het netwerk in Packet Tracer
+                </figcaption>
+            </figure>
+
+            <figure>
+                <img src="assets/images/webwiz-dag2.png"
+                    alt="Racklayout van het WebWiz-project">
+
+                <figcaption>
+                    Dia 2 van 4: de racklayout
+                </figcaption>
+            </figure>
+
+            <figure>
+                <img src="assets/images/webwiz-dag3.png"
+                    alt="Patchplan van het WebWiz-project">
+
+                <figcaption>
+                    Dia 3 van 4: het patchplan
+                </figcaption>
+            </figure>
+
+            <figure>
+                <img src="assets/images/webwiz-dag4.png"
+                    alt="Aankooplijst van het WebWiz-project">
+
+                <figcaption>
+                    Dia 4 van 4: de aankooplijst
+                </figcaption>
+            </figure>
+
+        </div>
+
+        <!-- WAT WE GEDAAN HEBBEN -->
+        <h3>Wat we gedaan hebben</h3>
+
+        <ul>
+
+            <li>
+                <strong>Bekabeling:</strong>
+                elk bureau, de vergaderzaal, de pauzeruimte en het
+                onthaal kregen wallmounts, verbonden met pc's,
+                IP-telefoons, printers en vijf access points.
+            </li>
+
+            <li>
+                <strong>Racklayout:</strong>
+                we tekenden een 26U-rack met een router, vier
+                patchpanelen met elk een switch, twee servers
+                en de stroomvoorziening.
+            </li>
+
+            <li>
+                <strong>Patchplan:</strong>
+                per wallmount noteerden we het patchpaneel,
+                de poort, de switchpoort en het toestel dat eraan hangt.
+            </li>
+
+            <li>
+                <strong>Aankooplijst:</strong>
+                we zochten echte onderdelen op met prijs en aantal.
+                We kwamen uit op een totaal van 21.242,28 euro inclusief btw.
+            </li>
+
+        </ul>
+
+        <!-- EXTRA INFORMATIE -->
+        <h3>Extra informatie</h3>
+
+        <div class="info-cards">
+
+            <article class="info-card">
+
+                <h4>Vak</h4>
+
+                <p>
+                    Datacom en netwerken, in duo met een medestudent.
+                </p>
+
+            </article>
+
+            <article class="info-card">
+
+                <h4>Tools</h4>
+
+                <p>
+                    Cisco Packet Tracer en Excel.
+                </p>
+
+            </article>
+
+            <article class="info-card">
+
+                <h4>Technologie</h4>
+
+                <p>
+                    Switches, router, patchpanelen, VLAN-trunks,
+                    access points en Cat 6-bekabeling.
+                </p>
+
+            </article>
+
+            <article class="info-card">
+
+                <h4>Resultaat</h4>
+
+                <p>
+                    Een werkend netwerk in Packet Tracer en een
+                    volledig uitgewerkt dossier.
+                </p>
+
+            </article>
+
+        </div>
+
+    </section>
+
+    <!-- RECHTER ZIJBALK -->
+    <aside class="sidebar">
+
+        <h3>Wat ik leerde</h3>
+
+        <ul>
+
+            <li>
+                Een netwerk plannen voor een volledig gebouw
+            </li>
+
+            <li>
+                Een rack logisch indelen
+            </li>
+
+            <li>
+                Bekabeling documenteren in een patchplan
+            </li>
+
+            <li>
+                Een budget opmaken met echte prijzen
+            </li>
+
+            <li>
+                Samenwerken en taken verdelen
+            </li>
+
+        </ul>
+
+        <a href="portfolio.html" class="back-button">
+            Terug naar alle projecten
+        </a>
+
+    </aside>
+
+</main>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <p>© Nenath De Mulder</p>
+    </footer>
+
+</body>
+</html>
